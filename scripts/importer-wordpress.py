@@ -224,7 +224,13 @@ def pandoc(fragment):
         ["pandoc", "-f", "html", "-t", "gfm-raw_attribute", "--wrap=none"],
         input=fragment, capture_output=True, text=True, check=True,
     )
-    return r.stdout.strip()
+    md = r.stdout.strip()
+    # sauts de ligne <br> : pandoc écrit « \\ » en fin de ligne, que MkDocs
+    # ne comprend pas ; on met deux espaces (et rien en fin de paragraphe)
+    md = re.sub(r"\\\n(?=\s*\n|$)", "\n", md + "\n").strip()
+    md = re.sub(r"\\$", "", md)
+    md = re.sub(r"\\\n", "  \n", md)
+    return md
 
 
 def galerie(fig, page):
@@ -334,6 +340,9 @@ def main():
         # « Qui sommes-nous? » répète son titre en h2
         corps = re.sub(r"^## " + re.escape(titre) + r"\s*\n", "", corps)
         avant = ""
+        if slug == "les-associations":
+            # une liste de liens, un par ligne
+            corps = "\n".join("- " + l.strip() for l in corps.splitlines() if l.strip())
         if md.startswith("archives/"):
             avant = (
                 '!!! note "Archive"\n    Page de l\'ancien site, gardée pour mémoire. '

@@ -56,13 +56,13 @@ Considérant le niveau de maturité et d’abstraction des jeunes entre 4 et 17 
 - PESÉVÉRANCE
 - COURAGE
 
-Si vous cherchez:\
-– une activité physique complète\
-– un moyen d’auto-défense efficace\
-– une discipline personnelle enrichissante\
-– une confiance en soi assurée\
-Nous avons la solution…\
-Le Taekwon-Do,\
-c’est plus qu’un art,\
-c’est plus qu’un sport,\
+Si vous cherchez:  
+– une activité physique complète  
+– un moyen d’auto-défense efficace  
+– une discipline personnelle enrichissante  
+– une confiance en soi assurée  
+Nous avons la solution…  
+Le Taekwon-Do,  
+c’est plus qu’un art,  
+c’est plus qu’un sport,  
 c’est un mode de vie…!
