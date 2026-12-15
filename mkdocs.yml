@@ -1,0 +1,94 @@
+site_name: Club de Taekwon-Do ITF Hosinsul
+site_description: >-
+  Club de Taekwon-Do ITF de Sainte-Thérèse–Blainville : le club, l'équipe,
+  l'horaire des cours et la médiathèque.
+site_url: https://yvmori1.github.io/hosinsul/
+repo_url: https://github.com/yvmori1/hosinsul
+repo_name: hosinsul
+edit_uri: edit/main/docs/
+copyright: © Club de Taekwon-Do Hosinsul — Sainte-Thérèse–Blainville
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: fr
+  # même logo et mêmes couleurs que la boîte à outils (outils.hosinsul.ca)
+  logo: images/logo/hosinsul-contour.svg
+  favicon: assets/icones/favicon.png
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.top
+    - navigation.path
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: red
+      toggle:
+        icon: material/weather-night
+        name: Passer au thème sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: red
+      toggle:
+        icon: material/weather-sunny
+        name: Passer au thème clair
+
+extra_css:
+  - assets/site.css
+
+plugins:
+  - search:
+      lang: fr
+  # agrandir les photos des galeries au clic
+  - glightbox:
+      zoomable: true
+      skip_classes:
+        - portrait-lien
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.snippets:
+      base_path: docs
+      check_paths: true
+
+not_in_nav: |
+  /archives/**
+  /nouvelles/**
+  /le-club/equipe/**
+
+nav:
+  - Accueil: index.md
+  - Le Taekwon-Do:
+      - Qui sommes-nous?: le-taekwon-do/qui-sommes-nous.md
+      - Le TaeKwon-DO en bref: le-taekwon-do/le-taekwon-do-en-bref.md
+      - Les associations: le-taekwon-do/les-associations.md
+      - Origine du logo TaeKwon-DO ITF: le-taekwon-do/origine-du-logo.md
+  - Le Club de Blainville:
+      - Notre équipe: le-club/notre-equipe.md
+      - Horaire: le-club/horaire.md
+  - Médiathèque:
+      - mediatheque/index.md
+      - Adeptes et amis du club de Blainville: mediatheque/adeptes-et-amis.md
+      - Souvenirs – Formation des instructeurs: mediatheque/formation-des-instructeurs.md
+      - Souvenirs de l'UQAM: mediatheque/uqam.md
+      - Souvenirs de Montréal: mediatheque/montreal.md
+      - Souvenirs – Voyages en Corée: mediatheque/voyages-en-coree.md
+      - Souvenirs de Baie-Comeau: mediatheque/baie-comeau.md
+      - Souvenirs de Drummondville: mediatheque/drummondville.md
+      - Quelques vidéos: mediatheque/videos.md
+      - Voyage en Corée: mediatheque/voyage-en-coree.md
+  # La théorie reste sur la boîte à outils : un lien, pas une copie
+  - Théorie: https://outils.hosinsul.ca/
+  - Nous contacter: nous-contacter.md

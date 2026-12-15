@@ -1,0 +1,6 @@
+# Construction du site : pip install -r requirements.txt
+mkdocs-material==9.7.7
+mkdocs-glightbox==0.5.3
+# Import depuis l'ancien WordPress (scripts/importer-wordpress.py), plus pandoc
+beautifulsoup4
+requests
