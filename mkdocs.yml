@@ -43,6 +43,9 @@ theme:
 extra_css:
   - assets/site.css
 
+extra_javascript:
+  - assets/nouvel-onglet.js
+
 plugins:
   - search:
       lang: fr
