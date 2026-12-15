@@ -1,11 +1,9 @@
-// Théorie (boîte à outils) et Boutique et Gestion s'ouvrent dans un nouvel
-// onglet, dans le menu du haut comme dans le menu mobile.
+// Les liens vers la boîte à outils (outils.hosinsul.ca) et le site de gestion
+// (gestion.hosinsul.ca) s'ouvrent dans un nouvel onglet, partout sur le site :
+// menus du haut et mobile, boutons de l'accueil, liens dans les pages.
 (function () {
-  var cibles = ["https://outils.hosinsul.ca/", "https://gestion.hosinsul.ca/"];
-  cibles.forEach(function (url) {
-    document.querySelectorAll('.md-tabs a[href="' + url + '"], .md-nav a[href="' + url + '"]').forEach(function (a) {
-      a.target = "_blank";
-      a.rel = "noopener";
-    });
+  document.querySelectorAll('a[href^="https://outils.hosinsul.ca"], a[href^="https://gestion.hosinsul.ca"]').forEach(function (a) {
+    a.target = "_blank";
+    a.rel = "noopener";
   });
 })();
