@@ -35,9 +35,5 @@ hide:
 </div>
 
 [Inscrivez-vous !](https://activites.sportmax.ca/activites-famille-inscription-mirabel-lorraine.php){ .md-button .md-button--primary }
-[Horaire des cours](le-club/horaire.md){ .md-button }
+[Horaire des cours](https://gestion.hosinsul.ca/calendrier?vue=mois){ .md-button }
 [Théorie : la boîte à outils ITF](https://outils.hosinsul.ca/){ .md-button }
-
-## Horaire
-
---8<-- "le-club/horaire.md:tableau"

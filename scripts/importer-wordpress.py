@@ -33,7 +33,6 @@ PAGES = {
     "les-associations": "le-taekwon-do/les-associations.md",
     "origine-du-logo-taekwon-do-itf": "le-taekwon-do/origine-du-logo.md",
     "notre-equipe": "le-club/notre-equipe.md",
-    "horaire": "le-club/horaire.md",
     "adeptes-et-amis-du-club-de-blainville": "mediatheque/adeptes-et-amis.md",
     "souvenirs-formation-des-instructeurs": "mediatheque/formation-des-instructeurs.md",
     "souvenirs-de-luqam": "mediatheque/uqam.md",
@@ -79,7 +78,8 @@ ACCUEIL = [
 # Adresses de l'ancien site -> page du nouveau (liens internes)
 CHEMINS = {
     "/": "index.md",
-    "/horaire/": "le-club/horaire.md",
+    # l'horaire est le calendrier de gestion.hosinsul.ca (vue du mois)
+    "/horaire/": "https://gestion.hosinsul.ca/calendrier?vue=mois",
     "/nous-contacter/": "nous-contacter.md",
     "/informations/": "le-taekwon-do/qui-sommes-nous.md",
     "/le-club-de-blainville/": "le-club/notre-equipe.md",
@@ -157,7 +157,8 @@ def lien_interne(href, page):
         f = telecharger(url)
         return relatif(f, page) if f else href
     if p.path in CHEMINS:
-        return relatif(CHEMINS[p.path], page)
+        cible = CHEMINS[p.path]
+        return cible if cible.startswith("http") else relatif(cible, page)
     slug = p.path.rstrip("/").rsplit("/", 1)[-1]
     if slug in PAGES:
         return relatif(PAGES[slug], page)
@@ -333,9 +334,6 @@ def main():
         # « Qui sommes-nous? » répète son titre en h2
         corps = re.sub(r"^## " + re.escape(titre) + r"\s*\n", "", corps)
         avant = ""
-        if slug == "horaire":
-            # le tableau est aussi repris sur l'accueil (pymdownx.snippets)
-            corps = "<!-- --8<-- [start:tableau] -->\n\n" + corps + "\n\n<!-- --8<-- [end:tableau] -->"
         if md.startswith("archives/"):
             avant = (
                 '!!! note "Archive"\n    Page de l\'ancien site, gardée pour mémoire. '

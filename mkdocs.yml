@@ -77,7 +77,8 @@ nav:
       - Origine du logo TaeKwon-DO ITF: le-taekwon-do/origine-du-logo.md
   - Le Club de Blainville:
       - Notre équipe: le-club/notre-equipe.md
-      - Horaire: le-club/horaire.md
+      # l'horaire vit dans le calendrier de gestion.hosinsul.ca (vue du mois)
+      - Horaire: https://gestion.hosinsul.ca/calendrier?vue=mois
   - Médiathèque:
       - mediatheque/index.md
       - Adeptes et amis du club de Blainville: mediatheque/adeptes-et-amis.md
