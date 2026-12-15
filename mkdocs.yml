@@ -94,3 +94,5 @@ nav:
   # La théorie reste sur la boîte à outils : un lien, pas une copie
   - Théorie: https://outils.hosinsul.ca/
   - Nous contacter: nous-contacter.md
+  # site de gestion du club (boutique, inscriptions, calendrier)
+  - Boutique et Gestion: https://gestion.hosinsul.ca/
