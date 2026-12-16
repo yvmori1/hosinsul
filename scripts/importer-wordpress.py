@@ -30,7 +30,6 @@ UA = {"User-Agent": "hosinsul-import/1.0"}
 PAGES = {
     "qui-sommes-nous": "le-taekwon-do/qui-sommes-nous.md",
     "le-taekwon-do-en-bref": "le-taekwon-do/le-taekwon-do-en-bref.md",
-    "les-associations": "le-taekwon-do/les-associations.md",
     "origine-du-logo-taekwon-do-itf": "le-taekwon-do/origine-du-logo.md",
     "notre-equipe": "le-club/notre-equipe.md",
     "adeptes-et-amis-du-club-de-blainville": "mediatheque/adeptes-et-amis.md",
