@@ -78,7 +78,7 @@ ACCUEIL = [
 CHEMINS = {
     "/": "index.md",
     # l'horaire est le calendrier de gestion.hosinsul.ca (vue du mois)
-    "/horaire/": "https://gestion.hosinsul.ca/calendrier?vue=mois",
+    "/horaire/": "horaire.md",
     "/nous-contacter/": "nous-contacter.md",
     "/informations/": "le-taekwon-do/qui-sommes-nous.md",
     "/le-club-de-blainville/": "le-club/notre-equipe.md",
